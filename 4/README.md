@@ -115,7 +115,7 @@ $$\mathrm{SE}_1=\sqrt{\frac{p(1-p)}{n}}=\sqrt{\frac{0{,}8862\cdot0{,}1138}{1502}
 
 Для кожного з 20 вузлів Conv графа `lab4_fp32.onnx` беремо ваги $W$ форми $(C_{\mathrm{out}},C_{\mathrm{in}},k_H,k_W)$ з `graph.initializer` за іменем другого входу вузла. Діапазон вихідного каналу $c$ і відношення $r$:
 
-$$\alpha_c=\max\,\lvert W_{c,\cdot,\cdot,\cdot}\rvert,\qquad r=\frac{\max_c\alpha_c}{\operatorname{median}_c\alpha_c}$$
+$$\alpha_c=\max\,\lvert W_{c,\cdot,\cdot,\cdot}\rvert,\qquad r=\frac{\max_c\alpha_c}{\mathrm{median}_c\alpha_c}$$
 
 Потензорна квантизація має один крок на весь тензор, заданий найбільшим діапазоном. Тому канал із діапазоном $\alpha_c$ використовує лише частку $\alpha_c/\max\alpha$ цілочисельної шкали і втрачає приблизно $\log_2(\max_{c'}\alpha_{c'}/\alpha_c)$ біта; для медіанного каналу це $\log_2 r$.
 
