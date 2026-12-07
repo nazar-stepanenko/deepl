@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.onnx
+seg_train/
+seg_test/
