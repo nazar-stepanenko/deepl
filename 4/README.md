@@ -35,7 +35,7 @@ uv run python run_lab4.py --model ../lab3/lab3_model.pt --split ../lab3/split.cs
 | ONNX / ONNX Runtime / NumPy | 1.23.2 / 1.32.0 / 2.5.5 |
 | Потоки | `intra_op_num_threads = 1`, `inter_op_num_threads = 1`, `CPUExecutionProvider` |
 | Розмір пакета | 1 для затримки, 64 для якості |
-| Умови вимірювання | *[ноутбук підключено до живлення, важкі програми закрито: підтвердіть]* |
+| Умови вимірювання | *[ноутбук підключено до живлення, важкі програми закрито]* |
 
 Відеокарта (NVIDIA GeForce GTX 1650) не використовувалась: усі вимірювання на CPU.
 
