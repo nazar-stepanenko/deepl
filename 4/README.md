@@ -9,7 +9,7 @@
 Python 3.12, версії залежностей зафіксовано в `uv.lock`. Модель і `split.csv` беруться з теки ЛР3 репозиторію, набір з локальної копії.
 
 ```bash
-cd lab4
+cd 4
 uv sync --frozen
 uv run python run_lab4.py --model ../lab3/lab3_model.pt --split ../lab3/split.csv --data "<тека, де лежать seg_train і seg_test>"
 ```
